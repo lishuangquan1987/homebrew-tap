@@ -14,22 +14,22 @@ class MygoAntDesignGallery < Formula
   on_macos do
     on_arm do
       url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v0.7.0/mygo-ant-design-gallery-0.7.0-darwin-arm64.zip"
-      sha256 "2243d15ce50d5d17d027cb9ae9a5e87263e100e63da5612604c1bd8bf2fd4e01"
+      sha256 "a00b5749f52f9cd3a96c01c74fbfe50fe0e4a28124d0a6630b456cd3ded88aa9"
     end
     on_intel do
       url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v0.7.0/mygo-ant-design-gallery-0.7.0-darwin-amd64.zip"
-      sha256 "f008b826bb3fce2da9a3519f1be58a9b1a71239f78e6d858207a15bef7fbc885"
+      sha256 "2cb0d6a7efeccfeaa61f09dd3fb028a52947a0d67d75179870b318154b37dd69"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v0.7.0/mygo-ant-design-gallery-0.7.0-linux-amd64.tar.gz"
-      sha256 "391c5803d7bb89f3884baf8c1c5583e77fc2e0ac6926150ba1892b8b21dce956"
+      sha256 "3e289aacba238d273cd7d06e1230d0fef7c4f80ef257f760bc7d9af10461f6a1"
     end
     on_arm do
       url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v0.7.0/mygo-ant-design-gallery-0.7.0-linux-arm64.tar.gz"
-      sha256 "987564b931ed749db55b60bfbe11d36653e8ce9ebc02a5399095c11161af35ab"
+      sha256 "8abc05ae3847f71e9f53088fbf1620ade92e717c40116a1396464feef2d30f9a"
     end
   end
 
