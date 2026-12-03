@@ -8,28 +8,28 @@
 class MygoAntDesignGallery < Formula
   desc "Ant Design style widget library gallery for MyGo (Go native UI)"
   homepage "https://lishuangquan1987.github.io/mygo-antdesign/"
-  version "0.6.1"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v0.6.1/mygo-ant-design-gallery-0.6.1-darwin-arm64.zip"
-      sha256 "cb82b2022221cf1e26646e5b2564108197d42bb3edb7ac6ac7722d32d3f6b494"
+      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v0.7.0/mygo-ant-design-gallery-0.7.0-darwin-arm64.zip"
+      sha256 "2243d15ce50d5d17d027cb9ae9a5e87263e100e63da5612604c1bd8bf2fd4e01"
     end
     on_intel do
-      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v0.6.1/mygo-ant-design-gallery-0.6.1-darwin-amd64.zip"
-      sha256 "4912e4e89ef09c7abdf63d17cf7de02981c88326fcfd119b3cbd4dd8736b0f72"
+      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v0.7.0/mygo-ant-design-gallery-0.7.0-darwin-amd64.zip"
+      sha256 "f008b826bb3fce2da9a3519f1be58a9b1a71239f78e6d858207a15bef7fbc885"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v0.6.1/mygo-ant-design-gallery-0.6.1-linux-amd64.tar.gz"
-      sha256 "5827899cb9ec72f8e0208ecbc64da78f12f150761e351859ce6a28aaf79382bd"
+      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v0.7.0/mygo-ant-design-gallery-0.7.0-linux-amd64.tar.gz"
+      sha256 "391c5803d7bb89f3884baf8c1c5583e77fc2e0ac6926150ba1892b8b21dce956"
     end
     on_arm do
-      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v0.6.1/mygo-ant-design-gallery-0.6.1-linux-arm64.tar.gz"
-      sha256 "61fc99227372dee5a26c6cc6a44bdfe98810e594142c92d052c65bee0ebc45df"
+      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v0.7.0/mygo-ant-design-gallery-0.7.0-linux-arm64.tar.gz"
+      sha256 "987564b931ed749db55b60bfbe11d36653e8ce9ebc02a5399095c11161af35ab"
     end
   end
 
