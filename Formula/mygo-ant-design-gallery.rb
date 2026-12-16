@@ -8,28 +8,28 @@
 class MygoAntDesignGallery < Formula
   desc "Ant Design style widget library gallery for MyGo (Go native UI)"
   homepage "https://lishuangquan1987.github.io/mygo-antdesign/"
-  version "1.0.0-preview4"
+  version "1.0.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v1.0.0-preview4/mygo-ant-design-gallery-1.0.0-preview4-darwin-arm64.zip"
-      sha256 "39eb70c5952e3a3c55d8f44f1a1db08097c63b63da2112f5421b6e7fd78008a3"
+      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v1.0.0/mygo-ant-design-gallery-1.0.0-darwin-arm64.zip"
+      sha256 "10e12c69dec58cc5f56eb5a8e99aea1f22484be9bed4d8b39c45e7232f7a6e61"
     end
     on_intel do
-      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v1.0.0-preview4/mygo-ant-design-gallery-1.0.0-preview4-darwin-amd64.zip"
-      sha256 "be38eca4e64e2107412379ccf26ee941ca6d0305905fb6b27e2aac8fa31cf9ae"
+      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v1.0.0/mygo-ant-design-gallery-1.0.0-darwin-amd64.zip"
+      sha256 "2bab13df97be31285bb58c5d77c2443b026f44bcba1e1db0b04bb181e66023a4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v1.0.0-preview4/mygo-ant-design-gallery-1.0.0-preview4-linux-amd64.tar.gz"
-      sha256 "a2adaa9ea278333263b04cd6f9c80c5ad82a6f00e815dedb4c6703b88bbe634c"
+      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v1.0.0/mygo-ant-design-gallery-1.0.0-linux-amd64.tar.gz"
+      sha256 "047c91c334fae431d0832a484ce3b79a52bb12a98cb3604fa33008dc7574af63"
     end
     on_arm do
-      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v1.0.0-preview4/mygo-ant-design-gallery-1.0.0-preview4-linux-arm64.tar.gz"
-      sha256 "6e4f3312f40ddc33b048719ad036b3dbd2517e3421affdf34f49b893ed5d2106"
+      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v1.0.0/mygo-ant-design-gallery-1.0.0-linux-arm64.tar.gz"
+      sha256 "2dcf1277937e3daf4c05841608d22c9f339639b58cd27b6db9766433c5cd42b4"
     end
   end
 
