@@ -8,28 +8,28 @@
 class MygoAntDesignGallery < Formula
   desc "Ant Design style widget library gallery for MyGo (Go native UI)"
   homepage "https://lishuangquan1987.github.io/mygo-antdesign/"
-  version "1.0.0"
+  version "2.0.0-rc.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v1.0.0/mygo-ant-design-gallery-1.0.0-darwin-arm64.zip"
-      sha256 "10e12c69dec58cc5f56eb5a8e99aea1f22484be9bed4d8b39c45e7232f7a6e61"
+      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v2.0.0-rc.1/mygo-ant-design-gallery-2.0.0-rc.1-darwin-arm64.zip"
+      sha256 "f779b8db1142ad08a8d56b9ccd60061b3932628175cdc2026675669dd0e9a839"
     end
     on_intel do
-      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v1.0.0/mygo-ant-design-gallery-1.0.0-darwin-amd64.zip"
-      sha256 "2bab13df97be31285bb58c5d77c2443b026f44bcba1e1db0b04bb181e66023a4"
+      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v2.0.0-rc.1/mygo-ant-design-gallery-2.0.0-rc.1-darwin-amd64.zip"
+      sha256 "f6f6bdc94e663bf4b5718bbab90c94d3d99717bb963738c1183e18b38d48c2ab"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v1.0.0/mygo-ant-design-gallery-1.0.0-linux-amd64.tar.gz"
-      sha256 "047c91c334fae431d0832a484ce3b79a52bb12a98cb3604fa33008dc7574af63"
+      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v2.0.0-rc.1/mygo-ant-design-gallery-2.0.0-rc.1-linux-amd64.tar.gz"
+      sha256 "8b9a248cda15782095f8338146d45043b4640512529fb74e84cdb1dc2aa3d210"
     end
     on_arm do
-      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v1.0.0/mygo-ant-design-gallery-1.0.0-linux-arm64.tar.gz"
-      sha256 "2dcf1277937e3daf4c05841608d22c9f339639b58cd27b6db9766433c5cd42b4"
+      url "https://github.com/lishuangquan1987/mygo-antdesign/releases/download/v2.0.0-rc.1/mygo-ant-design-gallery-2.0.0-rc.1-linux-arm64.tar.gz"
+      sha256 "f74a9cd9b9efbf905eb9043b1b21b9d32e6989b915c3b50925d5a746114377c2"
     end
   end
 
